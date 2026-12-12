@@ -1,0 +1,3 @@
+iopath
+--no-deps parlai
+sentence-transformers torch
