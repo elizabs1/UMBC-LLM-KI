@@ -1,2 +1,2 @@
-# llm-knowledge-infusion
+# LLM Knowledge Infusion Comparison
 Utilizing RMM with knowledge infusion specifically direct document infusion to strengthen LLM's ability to have long form conversations with users. Reference RMM paper by ... for the architecture of RMM with comparison between 2 different LLMs to see if their performance is better or worse. Tested only on Gemini-Flash-3.5 and ChatGPT Luna. Currently has shallow, semi-shallow, and deep knowledge infusions but unable to test currently since it is being API rate limited with the rate limiter not functioning as intended so will reduce the amount of prompts that are sent to the LLM.
