@@ -8,14 +8,14 @@ Inside the base directory run for Linux into the terminal:
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-pip install --editable .
+pip install -r requirements.txt
 ```
 
 To create an environment inside base directory for Windows run into the terminal:
 ```bash
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-pip install --editable .
+pip install -r requirements.txt
 ```
 
 Afterwards you will run the command `pip install -r requirements.txt` which will run through and pip install all the necessary libraries needed for this project.
