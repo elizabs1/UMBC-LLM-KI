@@ -1,3 +1,10 @@
 iopath
---no-deps parlai
-sentence-transformers torch
+parlai
+torch
+sentence-transformers
+openai
+google-genai
+python-dotenv
+pydantic
+matplotlib
+numpy
